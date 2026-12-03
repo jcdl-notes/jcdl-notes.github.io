@@ -248,6 +248,19 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/cpp/general/C++程序设计.pdf"
     },
     {
+      "id": "note-f425ae5e-fee3-463c-876c-06876d1f5b54",
+      "title": "C++第八章结构体",
+      "course": "cpp",
+      "edition": "2026-fall",
+      "kind": "专题笔记",
+      "featured": false,
+      "credit": "刘非凡",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-03",
+      "file": "files/2026-fall/cpp/general/C++第八章结构体.pdf"
+    },
+    {
       "id": "note-2434a115-dfc9-49c0-bcb5-91799f4d3c3b",
       "title": "C＋＋赛",
       "course": "cpp",
@@ -467,6 +480,12 @@ window.XINHUO_LIBRARY = {
     "revision": "2c249a00-a4d6-4791-bdbe-11da7fd185db"
   },
   "announcements": [
+    {
+      "id": "4b3aefcf-4145-40f4-91cc-435116769c65",
+      "note": "note-f425ae5e-fee3-463c-876c-06876d1f5b54",
+      "title": "C++第八章结构体",
+      "month": "2026-12"
+    },
     {
       "id": "2dcc20db-3679-49b8-992b-d16ded4b1c7d",
       "note": "note-b7027340-6cfc-4d96-8a0a-02c833b9284f",
