@@ -376,6 +376,19 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/engineering-drawing/general/图学基础与计算机绘图（工程制图）标注.pdf"
     },
     {
+      "id": "note-12fa8f92-de57-4e4b-9063-95f0f73cb5bf",
+      "title": "图学基础与计算机绘图（工程制图）投影与截交线",
+      "course": "engineering-drawing",
+      "edition": "2026-fall",
+      "kind": "专题笔记",
+      "featured": false,
+      "credit": "刘非凡",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-03",
+      "file": "files/2026-fall/engineering-drawing/general/图学基础与计算机绘图（工程制图）投影与截交线.pdf"
+    },
+    {
       "id": "note-d194a05c-8b9e-421f-9aa3-81fc8601433b",
       "title": "复变函数的求导",
       "course": "engineering-math",
@@ -569,6 +582,12 @@ window.XINHUO_LIBRARY = {
     "revision": "2c249a00-a4d6-4791-bdbe-11da7fd185db"
   },
   "announcements": [
+    {
+      "id": "406bd7ca-95ce-4b81-92dc-4f4c04b6186b",
+      "note": "note-12fa8f92-de57-4e4b-9063-95f0f73cb5bf",
+      "title": "图学基础与计算机绘图（工程制图）投影与截交线",
+      "month": "2026-12"
+    },
     {
       "id": "9d746b66-f2d1-4584-b8af-d87cc5a9bb66",
       "note": "note-667ed7ab-dd7f-4abb-9312-f1c672b90e45",
