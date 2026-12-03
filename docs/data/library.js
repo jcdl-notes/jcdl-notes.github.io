@@ -233,6 +233,19 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/circuits/general/电路历年题.pdf"
     },
     {
+      "id": "note-9558fc3b-31f0-49d4-a6d8-1a3ee2b8efde",
+      "title": "计算机",
+      "course": "college-computing",
+      "edition": "2026-fall",
+      "kind": "专题笔记",
+      "featured": false,
+      "credit": "刘非凡",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-03",
+      "file": "files/2026-fall/college-computing/general/计算机.pdf"
+    },
+    {
       "id": "note-ca0708ce-51c1-4419-80f2-5979e3b849b0",
       "title": "C++程序设计",
       "course": "cpp",
@@ -582,6 +595,12 @@ window.XINHUO_LIBRARY = {
     "revision": "2c249a00-a4d6-4791-bdbe-11da7fd185db"
   },
   "announcements": [
+    {
+      "id": "b38e5247-a30f-4c59-b2ac-49efd6952c81",
+      "note": "note-9558fc3b-31f0-49d4-a6d8-1a3ee2b8efde",
+      "title": "计算机",
+      "month": "2026-12"
+    },
     {
       "id": "406bd7ca-95ce-4b81-92dc-4f4c04b6186b",
       "note": "note-12fa8f92-de57-4e4b-9063-95f0f73cb5bf",
