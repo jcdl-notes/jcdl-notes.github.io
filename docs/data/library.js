@@ -101,6 +101,62 @@ window.XINHUO_LIBRARY = {
   ],
   "resources": [
     {
+      "id": "note-58de1121-1aef-488e-8423-6209f3059286",
+      "title": "电路题库汇编（含解答）",
+      "course": "circuits",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": true,
+      "credit": "熊付林",
+      "summary": "",
+      "topics": [
+        "习题解答"
+      ],
+      "updated": "2026-11-28",
+      "file": "files/2026-fall/circuits/featured/电路题库汇编.pdf"
+    },
+    {
+      "id": "note-452f6bfa-edbf-43ba-9c77-964b58ca38bc",
+      "title": "《电路》必会大题",
+      "course": "circuits",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": false,
+      "credit": "王帅",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-11-28",
+      "file": "files/2026-fall/circuits/general/《电路》必会大题.pdf"
+    },
+    {
+      "id": "note-20a7acbe-d4f1-45f0-9fd4-f0d899b257bf",
+      "title": "电路23.24.25年题",
+      "course": "circuits",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": false,
+      "credit": "",
+      "summary": "",
+      "topics": [
+        "23.24.25年期末题"
+      ],
+      "updated": "2026-11-28",
+      "file": "files/2026-fall/circuits/general/电路历年题.pdf"
+    },
+    {
+      "id": "note-ca0708ce-51c1-4419-80f2-5979e3b849b0",
+      "title": "C++程序设计",
+      "course": "cpp",
+      "edition": "2026-fall",
+      "kind": "专题笔记",
+      "featured": false,
+      "credit": "刘知君",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-03",
+      "file": "files/2026-fall/cpp/general/C++程序设计.pdf"
+    },
+    {
       "id": "note-2434a115-dfc9-49c0-bcb5-91799f4d3c3b",
       "title": "C＋＋赛",
       "course": "cpp",
@@ -312,49 +368,6 @@ window.XINHUO_LIBRARY = {
       "filename": "半导体错题 1.pdf",
       "bytes": 162650916,
       "assetId": 770603680
-    },
-    {
-      "id": "note-58de1121-1aef-488e-8423-6209f3059286",
-      "title": "电路题库汇编（含解答）",
-      "course": "circuits",
-      "edition": "2026-fall",
-      "kind": "习题整理",
-      "featured": true,
-      "credit": "熊付林",
-      "summary": "",
-      "topics": [
-        "习题解答"
-      ],
-      "updated": "2026-11-28",
-      "file": "files/2026-fall/circuits/featured/电路题库汇编.pdf"
-    },
-    {
-      "id": "note-20a7acbe-d4f1-45f0-9fd4-f0d899b257bf",
-      "title": "电路23.24.25年题",
-      "course": "circuits",
-      "edition": "2026-fall",
-      "kind": "习题整理",
-      "featured": false,
-      "credit": "",
-      "summary": "",
-      "topics": [
-        "23.24.25年期末题"
-      ],
-      "updated": "2026-11-28",
-      "file": "files/2026-fall/circuits/general/电路历年题.pdf"
-    },
-    {
-      "id": "note-452f6bfa-edbf-43ba-9c77-964b58ca38bc",
-      "title": "《电路》必会大题",
-      "course": "circuits",
-      "edition": "2026-fall",
-      "kind": "习题整理",
-      "featured": false,
-      "credit": "王帅",
-      "summary": "",
-      "topics": [],
-      "updated": "2026-11-28",
-      "file": "files/2026-fall/circuits/general/《电路》必会大题.pdf"
     }
   ],
   "notice": {
@@ -363,6 +376,12 @@ window.XINHUO_LIBRARY = {
     "revision": "2c249a00-a4d6-4791-bdbe-11da7fd185db"
   },
   "announcements": [
+    {
+      "id": "f617b572-6cba-4e31-b8f4-3f6b539c03bc",
+      "note": "note-ca0708ce-51c1-4419-80f2-5979e3b849b0",
+      "title": "C++程序设计",
+      "month": "2026-12"
+    },
     {
       "id": "08bc7e33-8b97-4f17-8046-f8d29b4788b0",
       "note": "note-58de1121-1aef-488e-8423-6209f3059286",
