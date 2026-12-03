@@ -363,6 +363,19 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/cpp/general/C++指针练习题.pdf"
     },
     {
+      "id": "note-667ed7ab-dd7f-4abb-9312-f1c672b90e45",
+      "title": "图学基础与计算机绘图（工程制图）标注",
+      "course": "engineering-drawing",
+      "edition": "2026-fall",
+      "kind": "专题笔记",
+      "featured": false,
+      "credit": "刘非凡",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-03",
+      "file": "files/2026-fall/engineering-drawing/general/图学基础与计算机绘图（工程制图）标注.pdf"
+    },
+    {
       "id": "note-d194a05c-8b9e-421f-9aa3-81fc8601433b",
       "title": "复变函数的求导",
       "course": "engineering-math",
@@ -556,6 +569,12 @@ window.XINHUO_LIBRARY = {
     "revision": "2c249a00-a4d6-4791-bdbe-11da7fd185db"
   },
   "announcements": [
+    {
+      "id": "9d746b66-f2d1-4584-b8af-d87cc5a9bb66",
+      "note": "note-667ed7ab-dd7f-4abb-9312-f1c672b90e45",
+      "title": "图学基础与计算机绘图（工程制图）标注",
+      "month": "2026-12"
+    },
     {
       "id": "5588b46a-72fb-4a4e-91d1-df973ccfaf95",
       "note": "note-4c4e79c5-743f-4cc6-9d2a-cdb1b2bf2a16",
