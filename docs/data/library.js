@@ -313,6 +313,19 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/cpp/general/C++第四章函数.pdf"
     },
     {
+      "id": "note-a4c717e1-aed4-43f0-9659-c42418d02cd7",
+      "title": "C++第五章+第六章数组",
+      "course": "cpp",
+      "edition": "2026-fall",
+      "kind": "专题笔记",
+      "featured": false,
+      "credit": "刘非凡",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-03",
+      "file": "files/2026-fall/cpp/general/C++第五章+第六章数组.pdf"
+    },
+    {
       "id": "note-2434a115-dfc9-49c0-bcb5-91799f4d3c3b",
       "title": "C＋＋赛",
       "course": "cpp",
@@ -532,6 +545,12 @@ window.XINHUO_LIBRARY = {
     "revision": "2c249a00-a4d6-4791-bdbe-11da7fd185db"
   },
   "announcements": [
+    {
+      "id": "4741855e-b6a8-4734-9246-fe80c830dc9c",
+      "note": "note-a4c717e1-aed4-43f0-9659-c42418d02cd7",
+      "title": "C++第五章+第六章数组",
+      "month": "2026-12"
+    },
     {
       "id": "4bb5d52f-8e27-4bb6-b501-cf64e66943f2",
       "note": "note-8396c248-2f34-4c9f-a733-6ba38a61cf1d",
