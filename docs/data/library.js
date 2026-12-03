@@ -287,6 +287,19 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/cpp/general/C++第七章指针.pdf"
     },
     {
+      "id": "note-c49b456b-3d26-4f8d-8962-aa4fb5cb6a0b",
+      "title": "C++第三章语句",
+      "course": "cpp",
+      "edition": "2026-fall",
+      "kind": "专题笔记",
+      "featured": false,
+      "credit": "刘非凡",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-03",
+      "file": "files/2026-fall/cpp/general/C++第三章语句.pdf"
+    },
+    {
       "id": "note-2434a115-dfc9-49c0-bcb5-91799f4d3c3b",
       "title": "C＋＋赛",
       "course": "cpp",
@@ -506,6 +519,12 @@ window.XINHUO_LIBRARY = {
     "revision": "2c249a00-a4d6-4791-bdbe-11da7fd185db"
   },
   "announcements": [
+    {
+      "id": "b017c83f-7c3a-42fb-b0f0-5c1938333698",
+      "note": "note-c49b456b-3d26-4f8d-8962-aa4fb5cb6a0b",
+      "title": "C++第三章语句",
+      "month": "2026-12"
+    },
     {
       "id": "fe08b832-a2b9-445a-b435-8c2c4bb9c65a",
       "note": "note-8b9e7aad-5619-4138-b5dd-73bfb89c77f5",
