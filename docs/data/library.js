@@ -153,6 +153,19 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/calculus-i/general/高数第三章微分中值定理与导数应用.pdf"
     },
     {
+      "id": "note-86dcd660-1041-4209-93c4-caa12509d5ef",
+      "title": "高数第四章不定积分",
+      "course": "calculus-i",
+      "edition": "2026-fall",
+      "kind": "专题笔记",
+      "featured": false,
+      "credit": "刘非凡",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-03",
+      "file": "files/2026-fall/calculus-i/general/高数第四章不定积分.pdf"
+    },
+    {
       "id": "note-58de1121-1aef-488e-8423-6209f3059286",
       "title": "电路题库汇编（含解答）",
       "course": "circuits",
@@ -428,6 +441,12 @@ window.XINHUO_LIBRARY = {
     "revision": "2c249a00-a4d6-4791-bdbe-11da7fd185db"
   },
   "announcements": [
+    {
+      "id": "50abd84b-f0c9-42be-aa65-2dc3f589f536",
+      "note": "note-86dcd660-1041-4209-93c4-caa12509d5ef",
+      "title": "高数第四章不定积分",
+      "month": "2026-12"
+    },
     {
       "id": "2fe2babc-e8bc-435b-a6d1-895f7f9b2be6",
       "note": "note-edf5d310-dfe9-450b-baf1-77ffa1f897f8",
