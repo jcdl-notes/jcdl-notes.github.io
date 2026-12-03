@@ -114,6 +114,19 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/calculus-i/general/高等数学Ⅰ.pdf"
     },
     {
+      "id": "note-0a793ab2-eea6-4d8c-82e1-f853a4fc2e11",
+      "title": "高数第二章导数与微分",
+      "course": "calculus-i",
+      "edition": "2026-fall",
+      "kind": "专题笔记",
+      "featured": false,
+      "credit": "刘非凡",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-03",
+      "file": "files/2026-fall/calculus-i/general/高数第二章导数与微分.pdf"
+    },
+    {
       "id": "note-58de1121-1aef-488e-8423-6209f3059286",
       "title": "电路题库汇编（含解答）",
       "course": "circuits",
@@ -389,6 +402,12 @@ window.XINHUO_LIBRARY = {
     "revision": "2c249a00-a4d6-4791-bdbe-11da7fd185db"
   },
   "announcements": [
+    {
+      "id": "88151ef8-b983-4ee3-b11c-bc3d3fd6ccf6",
+      "note": "note-0a793ab2-eea6-4d8c-82e1-f853a4fc2e11",
+      "title": "高数第二章导数与微分",
+      "month": "2026-12"
+    },
     {
       "id": "1a03ad3b-ed8c-44b8-9096-236afb5914ae",
       "note": "note-aaa40894-5bfc-4ac9-b41b-49b4d56bc535",
