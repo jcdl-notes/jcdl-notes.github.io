@@ -166,6 +166,19 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/calculus-i/general/高数第四章不定积分.pdf"
     },
     {
+      "id": "note-fa11d5b3-87fc-4afe-89c0-077a770b13a0",
+      "title": "高数第五章定积分",
+      "course": "calculus-i",
+      "edition": "2026-fall",
+      "kind": "专题笔记",
+      "featured": false,
+      "credit": "刘非凡",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-03",
+      "file": "files/2026-fall/calculus-i/general/高数第五章定积分.pdf"
+    },
+    {
       "id": "note-58de1121-1aef-488e-8423-6209f3059286",
       "title": "电路题库汇编（含解答）",
       "course": "circuits",
@@ -441,6 +454,12 @@ window.XINHUO_LIBRARY = {
     "revision": "2c249a00-a4d6-4791-bdbe-11da7fd185db"
   },
   "announcements": [
+    {
+      "id": "dfffcb30-9d4d-4ac7-91dd-0b541c94b2d3",
+      "note": "note-fa11d5b3-87fc-4afe-89c0-077a770b13a0",
+      "title": "高数第五章定积分",
+      "month": "2026-12"
+    },
     {
       "id": "50abd84b-f0c9-42be-aa65-2dc3f589f536",
       "note": "note-86dcd660-1041-4209-93c4-caa12509d5ef",
