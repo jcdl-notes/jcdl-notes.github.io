@@ -430,19 +430,6 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/engineering-math/general/积分变换练习.pdf"
     },
     {
-      "id": "note-10725fec-200b-44d3-8a1d-d41836e608e1",
-      "title": "工程数学18-24年试卷及答案",
-      "course": "engineering-math",
-      "edition": "2026-fall",
-      "kind": "习题整理",
-      "featured": false,
-      "credit": "王帅",
-      "summary": "",
-      "topics": [],
-      "updated": "2026-11-27",
-      "file": "files/2026-fall/engineering-math/general/王帅工程数学3.5历年试卷及答案.pdf"
-    },
-    {
       "id": "note-3bb9f045-9633-464a-a78d-4c03138fc787",
       "title": "半导体技术基础重要英文术语",
       "course": "semiconductor",
@@ -587,6 +574,19 @@ window.XINHUO_LIBRARY = {
       "filename": "工程数学.pdf",
       "bytes": 81043765,
       "assetId": 781464521
+    },
+    {
+      "id": "note-10725fec-200b-44d3-8a1d-d41836e608e1",
+      "title": "工程数学18-24年试卷及答案",
+      "course": "engineering-math",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": false,
+      "credit": "",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-06",
+      "file": "files/2026-fall/engineering-math/general/王帅工程数学3.5历年试卷及答案.pdf"
     }
   ],
   "notice": {
