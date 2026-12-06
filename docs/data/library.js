@@ -246,6 +246,19 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/college-computing/general/计算机.pdf"
     },
     {
+      "id": "note-d8db3bc0-e106-47a7-926b-05eaad1c471f",
+      "title": "【C语言与C++】C语言 历年真题卷（含订正）",
+      "course": "cpp",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": false,
+      "credit": "沈姝冰",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-06",
+      "file": "files/2026-fall/cpp/general/【C语言与C++】C语言 历年真题卷（含订正）.pdf"
+    },
+    {
       "id": "note-ca0708ce-51c1-4419-80f2-5979e3b849b0",
       "title": "C++程序设计",
       "course": "cpp",
@@ -417,6 +430,58 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/engineering-math/featured/复变函数的求导.pdf"
     },
     {
+      "id": "note-bc2ed3d0-c28e-4cda-b507-c55e02009a5e",
+      "title": "2021工程数学(3.5学分)(A)",
+      "course": "engineering-math",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": false,
+      "credit": "",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-06",
+      "file": "files/2026-fall/engineering-math/general/2021工程数学(3.5学分)(A).pdf"
+    },
+    {
+      "id": "note-6479f15f-c142-40e5-9698-b97e170abc0c",
+      "title": "2022年工程数学(3.5学分)(A)(22.12.11))",
+      "course": "engineering-math",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": false,
+      "credit": "",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-06",
+      "file": "files/2026-fall/engineering-math/general/2022年工程数学(3.5学分)(A)(22.12.11)).pdf"
+    },
+    {
+      "id": "note-bd3b651a-4e76-4b81-8961-a925afe49108",
+      "title": "积分变换练习",
+      "course": "engineering-math",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": false,
+      "credit": "",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-06",
+      "file": "files/2026-fall/engineering-math/general/积分变换练习.pdf"
+    },
+    {
+      "id": "note-10725fec-200b-44d3-8a1d-d41836e608e1",
+      "title": "工程数学18-24年试卷及答案",
+      "course": "engineering-math",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": false,
+      "credit": "",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-06",
+      "file": "files/2026-fall/engineering-math/general/王帅工程数学3.5历年试卷及答案.pdf"
+    },
+    {
       "id": "note-3bb9f045-9633-464a-a78d-4c03138fc787",
       "title": "半导体技术基础重要英文术语",
       "course": "semiconductor",
@@ -505,48 +570,6 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/semiconductor/general/考前必看.pdf"
     },
     {
-      "id": "note-f3334dd5-f34e-453e-9101-7bdd54055dd0",
-      "title": "半导体习题",
-      "kind": "习题整理",
-      "credit": "沈明慧",
-      "topics": [],
-      "course": "semiconductor",
-      "edition": "2026-fall",
-      "featured": false,
-      "summary": "",
-      "updated": "2026-11-22",
-      "file": "https://github.com/jcdl-notes/jcdl-notes.github.io/releases/download/course-pdfs/semiconductor-c60d7007-f053-443c-8c78-2f5300b2c317.pdf",
-      "filename": "半导体错题 1.pdf",
-      "bytes": 162650916,
-      "assetId": 770603680
-    },
-    {
-      "id": "note-bc2ed3d0-c28e-4cda-b507-c55e02009a5e",
-      "title": "2021工程数学(3.5学分)(A)",
-      "course": "engineering-math",
-      "edition": "2026-fall",
-      "kind": "习题整理",
-      "featured": false,
-      "credit": "",
-      "summary": "",
-      "topics": [],
-      "updated": "2026-12-06",
-      "file": "files/2026-fall/engineering-math/general/2021工程数学(3.5学分)(A).pdf"
-    },
-    {
-      "id": "note-6479f15f-c142-40e5-9698-b97e170abc0c",
-      "title": "2022年工程数学(3.5学分)(A)(22.12.11))",
-      "course": "engineering-math",
-      "edition": "2026-fall",
-      "kind": "习题整理",
-      "featured": false,
-      "credit": "",
-      "summary": "",
-      "topics": [],
-      "updated": "2026-12-06",
-      "file": "files/2026-fall/engineering-math/general/2022年工程数学(3.5学分)(A)(22.12.11)).pdf"
-    },
-    {
       "id": "note-5ce6ec0c-3a00-426d-958a-dcec96e8320b",
       "title": "工程数学",
       "kind": "完整笔记",
@@ -563,30 +586,20 @@ window.XINHUO_LIBRARY = {
       "assetId": 781464521
     },
     {
-      "id": "note-10725fec-200b-44d3-8a1d-d41836e608e1",
-      "title": "工程数学18-24年试卷及答案",
-      "course": "engineering-math",
-      "edition": "2026-fall",
+      "id": "note-f3334dd5-f34e-453e-9101-7bdd54055dd0",
+      "title": "半导体习题",
       "kind": "习题整理",
-      "featured": false,
-      "credit": "",
-      "summary": "",
+      "credit": "沈明慧",
       "topics": [],
-      "updated": "2026-12-06",
-      "file": "files/2026-fall/engineering-math/general/王帅工程数学3.5历年试卷及答案.pdf"
-    },
-    {
-      "id": "note-bd3b651a-4e76-4b81-8961-a925afe49108",
-      "title": "积分变换练习",
-      "course": "engineering-math",
+      "course": "semiconductor",
       "edition": "2026-fall",
-      "kind": "习题整理",
       "featured": false,
-      "credit": "",
       "summary": "",
-      "topics": [],
-      "updated": "2026-12-06",
-      "file": "files/2026-fall/engineering-math/general/积分变换练习.pdf"
+      "updated": "2026-11-22",
+      "file": "https://github.com/jcdl-notes/jcdl-notes.github.io/releases/download/course-pdfs/semiconductor-c60d7007-f053-443c-8c78-2f5300b2c317.pdf",
+      "filename": "半导体错题 1.pdf",
+      "bytes": 162650916,
+      "assetId": 770603680
     }
   ],
   "notice": {
@@ -595,6 +608,12 @@ window.XINHUO_LIBRARY = {
     "revision": "6fc220fe-501d-43f3-ad11-83c598f6428f"
   },
   "announcements": [
+    {
+      "id": "6d89c14f-1ba7-44ee-91cc-771725cb6c24",
+      "note": "note-d8db3bc0-e106-47a7-926b-05eaad1c471f",
+      "title": "【C语言与C++】C语言 历年真题卷（含订正）",
+      "month": "2026-12"
+    },
     {
       "id": "b38e5247-a30f-4c59-b2ac-49efd6952c81",
       "note": "note-9558fc3b-31f0-49d4-a6d8-1a3ee2b8efde",
