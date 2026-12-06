@@ -417,19 +417,6 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/engineering-math/featured/复变函数的求导.pdf"
     },
     {
-      "id": "note-bd3b651a-4e76-4b81-8961-a925afe49108",
-      "title": "积分变换练习",
-      "course": "engineering-math",
-      "edition": "2026-fall",
-      "kind": "习题整理",
-      "featured": false,
-      "credit": "王宇航",
-      "summary": "",
-      "topics": [],
-      "updated": "2026-11-23",
-      "file": "files/2026-fall/engineering-math/general/积分变换练习.pdf"
-    },
-    {
       "id": "note-3bb9f045-9633-464a-a78d-4c03138fc787",
       "title": "半导体技术基础重要英文术语",
       "course": "semiconductor",
@@ -587,6 +574,19 @@ window.XINHUO_LIBRARY = {
       "topics": [],
       "updated": "2026-12-06",
       "file": "files/2026-fall/engineering-math/general/王帅工程数学3.5历年试卷及答案.pdf"
+    },
+    {
+      "id": "note-bd3b651a-4e76-4b81-8961-a925afe49108",
+      "title": "积分变换练习",
+      "course": "engineering-math",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": false,
+      "credit": "",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-06",
+      "file": "files/2026-fall/engineering-math/general/积分变换练习.pdf"
     }
   ],
   "notice": {
