@@ -417,19 +417,6 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/engineering-math/featured/复变函数的求导.pdf"
     },
     {
-      "id": "note-bc2ed3d0-c28e-4cda-b507-c55e02009a5e",
-      "title": "2021工程数学(3.5学分)(A)",
-      "course": "engineering-math",
-      "edition": "2026-fall",
-      "kind": "习题整理",
-      "featured": false,
-      "credit": "王帅",
-      "summary": "",
-      "topics": [],
-      "updated": "2026-11-27",
-      "file": "files/2026-fall/engineering-math/general/2021工程数学(3.5学分)(A).pdf"
-    },
-    {
       "id": "note-6479f15f-c142-40e5-9698-b97e170abc0c",
       "title": "2022年工程数学(3.5学分)(A)(22.12.11))",
       "course": "engineering-math",
@@ -587,6 +574,19 @@ window.XINHUO_LIBRARY = {
       "filename": "半导体错题 1.pdf",
       "bytes": 162650916,
       "assetId": 770603680
+    },
+    {
+      "id": "note-bc2ed3d0-c28e-4cda-b507-c55e02009a5e",
+      "title": "2021工程数学(3.5学分)(A)",
+      "course": "engineering-math",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": false,
+      "credit": "",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-06",
+      "file": "files/2026-fall/engineering-math/general/2021工程数学(3.5学分)(A).pdf"
     }
   ],
   "notice": {
