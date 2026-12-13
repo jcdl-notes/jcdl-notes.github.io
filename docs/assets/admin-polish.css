@@ -1,0 +1,585 @@
+/* Management interface visual refresh. Scoped to tools/editor.html. */
+:root {
+  --admin-ink: #172b48;
+  --admin-muted: #687993;
+  --admin-line: #e1e8f1;
+  --admin-blue: #315d96;
+}
+
+body:has(.editor) {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 4% 0%, rgba(213, 229, 249, .45), transparent 34rem),
+    #f3f6fa;
+  color: var(--admin-ink);
+}
+
+.top:has(.admin-nav) {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  border-bottom-color: rgba(215, 225, 238, .88);
+  background: rgba(250, 252, 255, .9);
+  box-shadow: 0 3px 15px rgba(26, 50, 82, .035);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.top:has(.admin-nav) .top-row {
+  min-height: 70px;
+}
+
+.top:has(.admin-nav) .brand {
+  gap: 12px;
+}
+
+.top:has(.admin-nav) .brand span {
+  color: #1b3152;
+}
+
+.top:has(.admin-nav) .college-logo {
+  box-shadow: 0 2px 9px rgba(30, 60, 100, .1);
+}
+
+.admin-nav {
+  gap: 8px;
+}
+
+.admin-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid #e1e8f1;
+  border-radius: 999px;
+  background: #fff;
+  color: #476789;
+  font-size: 12px;
+  font-weight: 650;
+  text-decoration: none;
+  transition: border-color .16s ease, background .16s ease, transform .16s ease;
+}
+
+.admin-nav a:hover {
+  transform: translateY(-1px);
+  border-color: #bfd0e4;
+  background: #f6f9fd;
+  text-decoration: none;
+}
+
+.editor {
+  max-width: 1040px;
+  padding: 34px 0 58px;
+}
+
+.editor > h1 {
+  margin: 0 0 15px;
+  color: #172b48;
+  font-size: clamp(27px, 3vw, 34px);
+  letter-spacing: -.035em;
+}
+
+.publish-panel {
+  min-height: 52px;
+  gap: 8px 14px;
+  padding: 10px 14px;
+  border-color: #d9e5f3;
+  border-radius: 13px;
+  background: linear-gradient(100deg, #f4f8fe, #edf4fc);
+  color: #4f6684;
+  box-shadow: 0 3px 11px rgba(36, 64, 98, .035);
+}
+
+.publish-panel p {
+  flex: 1 1 300px;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.publish-panel a {
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.editor #edit-status {
+  margin: 8px 2px 12px;
+  font-size: 13px;
+}
+
+.editor-box {
+  margin: 15px 0;
+  padding: clamp(17px, 2.6vw, 24px);
+  border: 1px solid var(--admin-line);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, .96);
+  box-shadow: 0 5px 18px rgba(30, 53, 83, .045);
+}
+
+.editor-box h2 {
+  margin: 0;
+  color: #203858;
+  font-size: 19px;
+  letter-spacing: -.02em;
+}
+
+.editor-box h3 {
+  margin: 20px 0 11px;
+  color: #344e70;
+  font-size: 15px;
+}
+
+.editor-fields {
+  gap: 15px 16px;
+}
+
+.editor-fields label,
+.admin-filters label {
+  gap: 7px;
+  color: #50627a;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.editor input:not([type=checkbox]),
+.editor select,
+.editor textarea {
+  min-height: 43px;
+  padding: 9px 11px;
+  border: 1px solid #dce5ef;
+  border-radius: 10px;
+  background: #fff;
+  color: #203653;
+  font-size: 13px;
+  transition: border-color .16s ease, box-shadow .16s ease, background .16s ease;
+}
+
+.editor textarea {
+  min-height: auto;
+  line-height: 1.65;
+  resize: vertical;
+}
+
+.editor input:not([type=checkbox]):focus,
+.editor select:focus,
+.editor textarea:focus {
+  border-color: #82a4cf;
+  outline: 0;
+  box-shadow: 0 0 0 4px rgba(83, 127, 183, .13);
+}
+
+.editor input::placeholder {
+  color: #9aa7b8;
+  font-weight: 400;
+}
+
+.editor input[type=file] {
+  min-height: 48px;
+  padding: 7px;
+  border-style: dashed;
+  background: #fbfcfe;
+  color: #65758b;
+}
+
+.editor input[type=file]::file-selector-button {
+  min-height: 31px;
+  margin-right: 10px;
+  padding: 0 11px;
+  border: 1px solid #d8e3ef;
+  border-radius: 7px;
+  background: #f0f5fb;
+  color: #365a86;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.editor .checkbox {
+  min-height: 43px;
+  padding: 0 12px;
+  border: 1px solid #e5ebf2;
+  border-radius: 10px;
+  background: #f9fbfd;
+  color: #536780;
+  font-size: 12px;
+}
+
+.editor .checkbox input {
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  accent-color: #315d96;
+}
+
+.editor .action {
+  min-height: 38px;
+  padding: 8px 13px;
+  border: 1px solid #d5e1ef;
+  border-radius: 9px;
+  background: #f2f6fc;
+  color: #31557f;
+  font-size: 12px;
+  font-weight: 650;
+  transition: transform .16s ease, box-shadow .16s ease, background .16s ease, border-color .16s ease;
+}
+
+.editor .action:hover:not(:disabled) {
+  transform: translateY(-1px);
+  border-color: #b9cce2;
+  background: #e9f1fb;
+  box-shadow: 0 4px 10px rgba(39, 71, 111, .08);
+}
+
+.editor .action:focus-visible,
+.admin-nav a:focus-visible {
+  outline: 3px solid rgba(71, 123, 197, .42);
+  outline-offset: 2px;
+}
+
+#upload > p:not(.section-kicker) {
+  color: #7a899d;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+#upload > p:last-child {
+  margin: 18px 0 0;
+}
+
+#upload > p:last-child .action {
+  min-height: 42px;
+  padding-inline: 18px;
+  border-color: #315d96;
+  background: #315d96;
+  color: #fff;
+  box-shadow: 0 4px 11px rgba(49, 93, 150, .18);
+}
+
+#upload > p:last-child .action:hover:not(:disabled) {
+  border-color: #264e80;
+  background: #264e80;
+}
+
+.upload-details {
+  margin-top: 18px;
+  padding-top: 17px;
+  border-top: 1px solid #edf0f5;
+}
+
+.upload-details .section-kicker {
+  margin: 0 0 13px;
+  color: #4f719b;
+  font-size: 11px;
+  letter-spacing: .08em;
+}
+
+#traffic-summary {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+#traffic-summary > div {
+  padding: 13px 15px;
+  border: 1px solid #e5ebf3;
+  border-radius: 12px;
+  background: #f9fbfe;
+}
+
+#traffic-summary strong {
+  color: #456487;
+  font-size: 12px;
+}
+
+#traffic-summary p {
+  margin: 7px 0 0;
+  color: #6c7b91;
+  font-size: 12px;
+}
+
+#traffic-summary b {
+  color: #1c3e68;
+  font-size: 17px;
+  font-variant-numeric: tabular-nums;
+}
+
+#traffic-status {
+  margin-bottom: 0;
+  color: var(--admin-muted);
+  font-size: 12px;
+}
+
+#category {
+  margin-top: 16px;
+}
+
+#course-management {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid #edf0f5;
+}
+
+#course-state,
+#course-operation-status,
+#notice-management-status,
+#timeline-management-status {
+  margin: 3px 0;
+  color: var(--admin-muted);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.entry-actions {
+  flex-wrap: wrap;
+}
+
+.announcement-editor {
+  padding: 0;
+  overflow: hidden;
+}
+
+.announcement-editor summary {
+  position: relative;
+  padding: 19px 23px;
+  color: #28486e;
+  font-size: 16px;
+  list-style: none;
+}
+
+.announcement-editor summary::-webkit-details-marker {
+  display: none;
+}
+
+.announcement-editor summary::after {
+  position: absolute;
+  top: 50%;
+  right: 23px;
+  color: #7185a0;
+  content: "+";
+  font-size: 21px;
+  font-weight: 400;
+  transform: translateY(-53%);
+}
+
+.announcement-editor[open] summary {
+  border-bottom: 1px solid #edf0f5;
+  background: #fbfcfe;
+}
+
+.announcement-editor[open] summary::after {
+  content: "−";
+}
+
+.announcement-editor > h3,
+.announcement-editor > form {
+  margin-right: 23px;
+  margin-left: 23px;
+}
+
+.announcement-editor > h3:first-of-type {
+  margin-top: 20px;
+}
+
+.announcement-editor > form:last-child {
+  margin-bottom: 23px;
+}
+
+.admin-list-head {
+  margin-bottom: 4px;
+}
+
+#entry-count,
+.entry-info small {
+  color: #7a899d;
+  font-size: 11px;
+}
+
+.admin-filters {
+  gap: 11px;
+  margin-top: 17px;
+  padding: 14px;
+  border: 1px solid #e8edf3;
+  border-radius: 12px;
+  background: #f9fbfd;
+}
+
+.admin-filters .checkbox {
+  justify-content: flex-start;
+  padding: 0 9px;
+}
+
+.entry-list {
+  margin-top: 13px;
+}
+
+.entry {
+  gap: 14px;
+  padding: 14px 2px;
+  border-top-color: #edf0f4;
+}
+
+.entry-info {
+  min-width: 0;
+  flex: 1 1 340px;
+  color: #233b5a;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.entry-info strong {
+  font-weight: 700;
+}
+
+.entry-info small {
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.entry-actions {
+  flex: 0 0 auto;
+  gap: 6px;
+}
+
+.entry-actions .action {
+  min-height: 33px;
+  padding: 6px 10px;
+  font-size: 11px;
+}
+
+.editor .action.danger {
+  border-color: #efd8db;
+  background: #fff8f8;
+  color: #a04450;
+}
+
+.editor .action.danger:hover:not(:disabled) {
+  border-color: #e6bec3;
+  background: #fff0f1;
+}
+
+#edit-note {
+  border: 1px solid #e0e7f0;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 24px 70px rgba(17, 37, 65, .24);
+}
+
+#edit-note::backdrop {
+  background: rgba(13, 31, 54, .53);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+}
+
+#edit-note .dialog-inner {
+  padding: clamp(20px, 4vw, 30px);
+}
+
+#edit-note .dialog-inner h2 {
+  color: #1e3556;
+}
+
+@media (max-width: 760px) {
+  .editor {
+    padding-top: 26px;
+  }
+
+  .admin-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .admin-filters label:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 620px) {
+  .top:has(.admin-nav) .top-row {
+    flex-wrap: wrap;
+    height: auto;
+    min-height: 62px;
+    padding-block: 8px;
+    gap: 7px;
+  }
+
+  .top:has(.admin-nav) .brand {
+    flex: 0 0 auto;
+  }
+
+  .top:has(.admin-nav) .admin-nav {
+    width: 100%;
+    justify-content: flex-end;
+    gap: 6px;
+  }
+
+  .admin-nav a {
+    min-height: 31px;
+    padding-inline: 8px;
+    font-size: 10px;
+  }
+
+  .editor {
+    padding: 23px 0 38px;
+  }
+
+  .editor > h1 {
+    margin-bottom: 12px;
+    font-size: 27px;
+  }
+
+  .editor-box {
+    margin: 11px 0;
+    padding: 16px;
+    border-radius: 14px;
+  }
+
+  .editor-box h2 {
+    font-size: 17px;
+  }
+
+  #traffic-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-filters {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 11px;
+  }
+
+  .entry {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .entry-actions {
+    width: 100%;
+  }
+
+  .entry-info {
+    flex-basis: 100%;
+  }
+
+  .announcement-editor summary {
+    padding: 17px 17px;
+    font-size: 15px;
+  }
+
+  .announcement-editor summary::after {
+    right: 17px;
+  }
+
+  .announcement-editor > h3,
+  .announcement-editor > form {
+    margin-right: 16px;
+    margin-left: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .admin-nav a,
+  .editor .action,
+  .editor input:not([type=checkbox]),
+  .editor select,
+  .editor textarea {
+    transition: none;
+  }
+}
