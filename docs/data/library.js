@@ -600,6 +600,25 @@ window.XINHUO_LIBRARY = {
       "filename": "半导体错题 1.pdf",
       "bytes": 162650916,
       "assetId": 770603680
+    },
+    {
+      "id": "note-d48aad9d-5c53-43c4-9d31-386cfcb875c4",
+      "title": "大学物理",
+      "kind": "习题整理",
+      "credit": "",
+      "topics": [
+        "20-24",
+        "10-16年期末卷"
+      ],
+      "course": "physics-ii",
+      "edition": "2026-fall",
+      "featured": false,
+      "summary": "",
+      "updated": "2026-12-17",
+      "file": "https://github.com/jcdl-notes/jcdl-notes.github.io/releases/download/course-pdfs/physics-ii-cb1ed719-e299-4cb9-bd20-88d7356760e6.pdf",
+      "filename": "大学物理.pdf",
+      "bytes": 40131179,
+      "assetId": 894596328
     }
   ],
   "notice": {
@@ -608,6 +627,12 @@ window.XINHUO_LIBRARY = {
     "revision": "6fc220fe-501d-43f3-ad11-83c598f6428f"
   },
   "announcements": [
+    {
+      "id": "d69044d9-a840-4846-86cc-c5c159220039",
+      "note": "note-d48aad9d-5c53-43c4-9d31-386cfcb875c4",
+      "title": "大学物理",
+      "month": "2026-12"
+    },
     {
       "id": "6d89c14f-1ba7-44ee-91cc-771725cb6c24",
       "note": "note-d8db3bc0-e106-47a7-926b-05eaad1c471f",
