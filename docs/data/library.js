@@ -289,6 +289,19 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/cpp/general/2022-答案.pdf"
     },
     {
+      "id": "note-14f107b5-a934-45cf-943c-8f82add3fd5d",
+      "title": "2022-试卷",
+      "course": "cpp",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": false,
+      "credit": "",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-18",
+      "file": "files/2026-fall/cpp/general/2022-试卷.pdf"
+    },
+    {
       "id": "note-ca0708ce-51c1-4419-80f2-5979e3b849b0",
       "title": "C++程序设计",
       "course": "cpp",
@@ -657,6 +670,12 @@ window.XINHUO_LIBRARY = {
     "revision": "6fc220fe-501d-43f3-ad11-83c598f6428f"
   },
   "announcements": [
+    {
+      "id": "91384891-b6ec-4d69-ae72-76ddfa9356b0",
+      "note": "note-14f107b5-a934-45cf-943c-8f82add3fd5d",
+      "title": "2022-试卷",
+      "month": "2026-12"
+    },
     {
       "id": "e06e13e9-2208-49e4-9eca-2aae681b67a2",
       "note": "note-aaffc702-3500-45e6-81c5-5270dcf722ff",
