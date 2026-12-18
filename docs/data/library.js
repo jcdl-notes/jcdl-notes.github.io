@@ -328,24 +328,6 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/cpp/general/C++程序设计.pdf"
     },
     {
-      "id": "note-2c8e84f6-a852-45b1-ad91-80c90014caa5",
-      "title": "C++程序设计期中辅导与朋辈课堂讲义",
-      "course": "cpp",
-      "edition": "2026-fall",
-      "kind": "专题笔记",
-      "featured": false,
-      "credit": "",
-      "summary": "期中课程辅导第1-6章、第7-14章及学业朋辈课堂三部分，分别从第1、113、280页开始。",
-      "topics": [
-        "C++基础",
-        "函数与数组",
-        "指针与结构体",
-        "面向对象"
-      ],
-      "updated": "2026-12-18",
-      "file": "files/2026-fall/cpp/general/C++程序设计期中辅导与朋辈课堂讲义.pdf"
-    },
-    {
       "id": "note-2434a115-dfc9-49c0-bcb5-91799f4d3c3b",
       "title": "C＋＋赛",
       "course": "cpp",
@@ -669,6 +651,25 @@ window.XINHUO_LIBRARY = {
       "filename": "半导体错题 1.pdf",
       "bytes": 162650916,
       "assetId": 770603680
+    },
+    {
+      "id": "note-2c8e84f6-a852-45b1-ad91-80c90014caa5",
+      "title": "C++程序设计期中辅导与朋辈课堂讲义",
+      "course": "cpp",
+      "edition": "2026-fall",
+      "kind": "专题笔记",
+      "featured": false,
+      "credit": "",
+      "summary": "每页排版6张幻灯片，共64页。期中辅导第1-6章、第7-14章和学业朋辈课堂分别从第1、20、48页开始。",
+      "topics": [
+        "C++基础",
+        "函数与数组",
+        "指针与结构体",
+        "面向对象"
+      ],
+      "updated": "2026-12-19",
+      "file": "files/2026-fall/cpp/general/C++程序设计期中辅导与朋辈课堂讲义.pdf",
+      "revision": "25464480-30f5-4aad-83d0-9a16752175fb"
     }
   ],
   "notice": {
