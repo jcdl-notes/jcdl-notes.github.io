@@ -315,97 +315,6 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/cpp/general/C++程序设计.pdf"
     },
     {
-      "id": "note-f425ae5e-fee3-463c-876c-06876d1f5b54",
-      "title": "C++第八章结构体",
-      "course": "cpp",
-      "edition": "2026-fall",
-      "kind": "专题笔记",
-      "featured": false,
-      "credit": "刘非凡",
-      "summary": "",
-      "topics": [],
-      "updated": "2026-12-03",
-      "file": "files/2026-fall/cpp/general/C++第八章结构体.pdf"
-    },
-    {
-      "id": "note-6a3a0bfc-8afd-49a0-be47-d0b45530359e",
-      "title": "C++第九章及之后面向对象的程序设计",
-      "course": "cpp",
-      "edition": "2026-fall",
-      "kind": "专题笔记",
-      "featured": false,
-      "credit": "刘非凡",
-      "summary": "",
-      "topics": [],
-      "updated": "2026-12-03",
-      "file": "files/2026-fall/cpp/general/C++第九章及之后面向对象的程序设计.pdf"
-    },
-    {
-      "id": "note-8b9e7aad-5619-4138-b5dd-73bfb89c77f5",
-      "title": "C++第七章指针",
-      "course": "cpp",
-      "edition": "2026-fall",
-      "kind": "专题笔记",
-      "featured": false,
-      "credit": "刘非凡",
-      "summary": "",
-      "topics": [],
-      "updated": "2026-12-03",
-      "file": "files/2026-fall/cpp/general/C++第七章指针.pdf"
-    },
-    {
-      "id": "note-c49b456b-3d26-4f8d-8962-aa4fb5cb6a0b",
-      "title": "C++第三章语句",
-      "course": "cpp",
-      "edition": "2026-fall",
-      "kind": "专题笔记",
-      "featured": false,
-      "credit": "刘非凡",
-      "summary": "",
-      "topics": [],
-      "updated": "2026-12-03",
-      "file": "files/2026-fall/cpp/general/C++第三章语句.pdf"
-    },
-    {
-      "id": "note-8396c248-2f34-4c9f-a733-6ba38a61cf1d",
-      "title": "C++第四章函数",
-      "course": "cpp",
-      "edition": "2026-fall",
-      "kind": "专题笔记",
-      "featured": false,
-      "credit": "刘非凡",
-      "summary": "",
-      "topics": [],
-      "updated": "2026-12-03",
-      "file": "files/2026-fall/cpp/general/C++第四章函数.pdf"
-    },
-    {
-      "id": "note-a4c717e1-aed4-43f0-9659-c42418d02cd7",
-      "title": "C++第五章+第六章数组",
-      "course": "cpp",
-      "edition": "2026-fall",
-      "kind": "专题笔记",
-      "featured": false,
-      "credit": "刘非凡",
-      "summary": "",
-      "topics": [],
-      "updated": "2026-12-03",
-      "file": "files/2026-fall/cpp/general/C++第五章+第六章数组.pdf"
-    },
-    {
-      "id": "note-4c4e79c5-743f-4cc6-9d2a-cdb1b2bf2a16",
-      "title": "C++第一章+第二章基础语法",
-      "course": "cpp",
-      "edition": "2026-fall",
-      "kind": "专题笔记",
-      "featured": false,
-      "credit": "刘非凡",
-      "summary": "",
-      "topics": [],
-      "updated": "2026-12-03",
-      "file": "files/2026-fall/cpp/general/C++第一章+第二章基础语法.pdf"
-    },
-    {
       "id": "note-2434a115-dfc9-49c0-bcb5-91799f4d3c3b",
       "title": "C＋＋赛",
       "course": "cpp",
@@ -613,6 +522,22 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/semiconductor/general/考前必看.pdf"
     },
     {
+      "id": "note-e4085917-25ce-425d-835a-beb884eee2dc",
+      "title": "C++程序设计专题笔记合订本",
+      "course": "cpp",
+      "edition": "2026-fall",
+      "kind": "专题笔记",
+      "featured": false,
+      "credit": "刘非凡",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-18",
+      "file": "https://github.com/jcdl-notes/jcdl-notes.github.io/releases/download/course-pdfs/cpp-c4798e98-2c5a-4042-a4fc-7b6b0e40de24.pdf",
+      "bytes": 44567028,
+      "assetId": 901756826,
+      "filename": "C++程序设计专题笔记合订本.pdf"
+    },
+    {
       "id": "note-5ce6ec0c-3a00-426d-958a-dcec96e8320b",
       "title": "工程数学",
       "kind": "完整笔记",
@@ -671,6 +596,12 @@ window.XINHUO_LIBRARY = {
   },
   "announcements": [
     {
+      "id": "05862c84-9b03-4f49-b973-ded98f6d906e",
+      "note": "note-e4085917-25ce-425d-835a-beb884eee2dc",
+      "title": "C++程序设计专题笔记合订本",
+      "month": "2026-12"
+    },
+    {
       "id": "a3533ca4-8f7b-4dfc-92c8-ee2d62532f1b",
       "note": "note-55e9e74d-1e0d-411c-9579-2fb6d171de9e",
       "title": "18-24年期末历年卷",
@@ -716,48 +647,6 @@ window.XINHUO_LIBRARY = {
       "id": "9d746b66-f2d1-4584-b8af-d87cc5a9bb66",
       "note": "note-667ed7ab-dd7f-4abb-9312-f1c672b90e45",
       "title": "图学基础与计算机绘图（工程制图）标注",
-      "month": "2026-12"
-    },
-    {
-      "id": "5588b46a-72fb-4a4e-91d1-df973ccfaf95",
-      "note": "note-4c4e79c5-743f-4cc6-9d2a-cdb1b2bf2a16",
-      "title": "C++第一章+第二章基础语法",
-      "month": "2026-12"
-    },
-    {
-      "id": "4741855e-b6a8-4734-9246-fe80c830dc9c",
-      "note": "note-a4c717e1-aed4-43f0-9659-c42418d02cd7",
-      "title": "C++第五章+第六章数组",
-      "month": "2026-12"
-    },
-    {
-      "id": "4bb5d52f-8e27-4bb6-b501-cf64e66943f2",
-      "note": "note-8396c248-2f34-4c9f-a733-6ba38a61cf1d",
-      "title": "C++第四章函数",
-      "month": "2026-12"
-    },
-    {
-      "id": "b017c83f-7c3a-42fb-b0f0-5c1938333698",
-      "note": "note-c49b456b-3d26-4f8d-8962-aa4fb5cb6a0b",
-      "title": "C++第三章语句",
-      "month": "2026-12"
-    },
-    {
-      "id": "fe08b832-a2b9-445a-b435-8c2c4bb9c65a",
-      "note": "note-8b9e7aad-5619-4138-b5dd-73bfb89c77f5",
-      "title": "C++第七章指针",
-      "month": "2026-12"
-    },
-    {
-      "id": "1a9f4134-2eff-413c-93b3-04c385359e9e",
-      "note": "note-6a3a0bfc-8afd-49a0-be47-d0b45530359e",
-      "title": "C++第九章及之后面向对象的程序设计",
-      "month": "2026-12"
-    },
-    {
-      "id": "4b3aefcf-4145-40f4-91cc-435116769c65",
-      "note": "note-f425ae5e-fee3-463c-876c-06876d1f5b54",
-      "title": "C++第八章结构体",
       "month": "2026-12"
     },
     {
