@@ -638,6 +638,24 @@ window.XINHUO_LIBRARY = {
       "filename": "半导体错题 1.pdf",
       "bytes": 162650916,
       "assetId": 770603680
+    },
+    {
+      "id": "note-5dd81199-b5a8-46cc-bef2-cea260a0c047",
+      "title": "半导体基础_主要知识点总结(1)",
+      "kind": "专题笔记",
+      "credit": "宋德曦",
+      "topics": [
+        "主要知识点总结"
+      ],
+      "course": "semiconductor",
+      "edition": "2026-fall",
+      "featured": true,
+      "summary": "",
+      "updated": "2026-12-18",
+      "file": "https://github.com/jcdl-notes/jcdl-notes.github.io/releases/download/course-pdfs/semiconductor-4fac5b96-45e6-4fe7-918c-c202b0dc3d1f.pdf",
+      "filename": "半导体基础_主要知识点总结(1).pdf",
+      "bytes": 34684946,
+      "assetId": 901839021
     }
   ],
   "notice": {
@@ -646,6 +664,12 @@ window.XINHUO_LIBRARY = {
     "revision": "6fc220fe-501d-43f3-ad11-83c598f6428f"
   },
   "announcements": [
+    {
+      "id": "0bf3b026-34e7-4156-9c0b-a3bd2e0c4a42",
+      "note": "note-5dd81199-b5a8-46cc-bef2-cea260a0c047",
+      "title": "半导体基础_主要知识点总结(1)",
+      "month": "2026-12"
+    },
     {
       "id": "59a02003-9524-45bb-9d4f-37f0a8d22191",
       "note": "note-2c8e84f6-a852-45b1-ad91-80c90014caa5",
