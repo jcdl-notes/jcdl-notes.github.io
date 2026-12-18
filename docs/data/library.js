@@ -367,6 +367,19 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/cpp/general/2021-答案.pdf"
     },
     {
+      "id": "note-e862f2cb-045a-4a27-b5a2-02fe2bfb0792",
+      "title": "2021-试卷",
+      "course": "cpp",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": false,
+      "credit": "",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-18",
+      "file": "files/2026-fall/cpp/general/2021-试卷.pdf"
+    },
+    {
       "id": "note-aaffc702-3500-45e6-81c5-5270dcf722ff",
       "title": "2022-答案",
       "course": "cpp",
@@ -878,6 +891,12 @@ window.XINHUO_LIBRARY = {
     "revision": "6fc220fe-501d-43f3-ad11-83c598f6428f"
   },
   "announcements": [
+    {
+      "id": "973731a7-f301-4fed-b56a-80c552429fca",
+      "note": "note-e862f2cb-045a-4a27-b5a2-02fe2bfb0792",
+      "title": "2021-试卷",
+      "month": "2026-12"
+    },
     {
       "id": "44706c05-565c-4f95-9826-18bfbeb1d325",
       "note": "note-1c765ffa-320e-4230-983b-7406f0503a76",
