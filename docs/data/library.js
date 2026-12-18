@@ -190,6 +190,21 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/calculus-i/general/高数第一章极限.pdf"
     },
     {
+      "id": "note-3e7faae5-3aeb-42f6-bee3-0e095055bbb2",
+      "title": "高数上期中",
+      "course": "calculus-i",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": false,
+      "credit": "",
+      "summary": "",
+      "topics": [
+        "高数上期中历年卷"
+      ],
+      "updated": "2026-12-18",
+      "file": "files/2026-fall/calculus-i/general/高数上期中.pdf"
+    },
+    {
       "id": "note-58de1121-1aef-488e-8423-6209f3059286",
       "title": "电路题库汇编（含解答）",
       "course": "circuits",
@@ -586,22 +601,6 @@ window.XINHUO_LIBRARY = {
       "assetId": 781464521
     },
     {
-      "id": "note-f3334dd5-f34e-453e-9101-7bdd54055dd0",
-      "title": "半导体习题",
-      "kind": "习题整理",
-      "credit": "沈明慧",
-      "topics": [],
-      "course": "semiconductor",
-      "edition": "2026-fall",
-      "featured": false,
-      "summary": "",
-      "updated": "2026-11-22",
-      "file": "https://github.com/jcdl-notes/jcdl-notes.github.io/releases/download/course-pdfs/semiconductor-c60d7007-f053-443c-8c78-2f5300b2c317.pdf",
-      "filename": "半导体错题 1.pdf",
-      "bytes": 162650916,
-      "assetId": 770603680
-    },
-    {
       "id": "note-d48aad9d-5c53-43c4-9d31-386cfcb875c4",
       "title": "大学物理",
       "kind": "习题整理",
@@ -619,6 +618,22 @@ window.XINHUO_LIBRARY = {
       "filename": "大学物理.pdf",
       "bytes": 40131179,
       "assetId": 894596328
+    },
+    {
+      "id": "note-f3334dd5-f34e-453e-9101-7bdd54055dd0",
+      "title": "半导体习题",
+      "kind": "习题整理",
+      "credit": "沈明慧",
+      "topics": [],
+      "course": "semiconductor",
+      "edition": "2026-fall",
+      "featured": false,
+      "summary": "",
+      "updated": "2026-11-22",
+      "file": "https://github.com/jcdl-notes/jcdl-notes.github.io/releases/download/course-pdfs/semiconductor-c60d7007-f053-443c-8c78-2f5300b2c317.pdf",
+      "filename": "半导体错题 1.pdf",
+      "bytes": 162650916,
+      "assetId": 770603680
     }
   ],
   "notice": {
@@ -627,6 +642,12 @@ window.XINHUO_LIBRARY = {
     "revision": "6fc220fe-501d-43f3-ad11-83c598f6428f"
   },
   "announcements": [
+    {
+      "id": "3b98efb1-a0ea-458e-bf3d-9035a41a4c28",
+      "note": "note-3e7faae5-3aeb-42f6-bee3-0e095055bbb2",
+      "title": "高数上期中",
+      "month": "2026-12"
+    },
     {
       "id": "d69044d9-a840-4846-86cc-c5c159220039",
       "note": "note-d48aad9d-5c53-43c4-9d31-386cfcb875c4",
