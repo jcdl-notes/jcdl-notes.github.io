@@ -261,19 +261,6 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/college-computing/general/计算机.pdf"
     },
     {
-      "id": "note-d8db3bc0-e106-47a7-926b-05eaad1c471f",
-      "title": "【C语言与C++】C语言 历年真题卷（含订正）",
-      "course": "cpp",
-      "edition": "2026-fall",
-      "kind": "习题整理",
-      "featured": false,
-      "credit": "沈姝冰",
-      "summary": "",
-      "topics": [],
-      "updated": "2026-12-06",
-      "file": "files/2026-fall/cpp/general/【C语言与C++】C语言 历年真题卷（含订正）.pdf"
-    },
-    {
       "id": "note-ca0708ce-51c1-4419-80f2-5979e3b849b0",
       "title": "C++程序设计",
       "course": "cpp",
@@ -634,6 +621,21 @@ window.XINHUO_LIBRARY = {
       "filename": "半导体错题 1.pdf",
       "bytes": 162650916,
       "assetId": 770603680
+    },
+    {
+      "id": "note-d8db3bc0-e106-47a7-926b-05eaad1c471f",
+      "title": "【C语言与C++】C语言 历年真题卷（含订正）",
+      "course": "cpp",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": false,
+      "credit": "沈姝冰",
+      "summary": "",
+      "topics": [
+        "含部分解答"
+      ],
+      "updated": "2026-12-18",
+      "file": "files/2026-fall/cpp/general/【C语言与C++】C语言 历年真题卷（含订正）.pdf"
     }
   ],
   "notice": {
