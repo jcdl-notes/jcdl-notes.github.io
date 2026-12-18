@@ -660,7 +660,7 @@ window.XINHUO_LIBRARY = {
       "kind": "专题笔记",
       "featured": false,
       "credit": "",
-      "summary": "每页排版6张幻灯片，共64页。期中辅导第1-6章、第7-14章和学业朋辈课堂分别从第1、20、48页开始。",
+      "summary": "",
       "topics": [
         "C++基础",
         "函数与数组",
