@@ -651,25 +651,6 @@ window.XINHUO_LIBRARY = {
       "filename": "半导体错题 1.pdf",
       "bytes": 162650916,
       "assetId": 770603680
-    },
-    {
-      "id": "note-2c8e84f6-a852-45b1-ad91-80c90014caa5",
-      "title": "C++程序设计期中辅导与朋辈课堂讲义",
-      "course": "cpp",
-      "edition": "2026-fall",
-      "kind": "专题笔记",
-      "featured": false,
-      "credit": "",
-      "summary": "",
-      "topics": [
-        "C++基础",
-        "函数与数组",
-        "指针与结构体",
-        "面向对象"
-      ],
-      "updated": "2026-12-19",
-      "file": "files/2026-fall/cpp/general/C++程序设计期中辅导与朋辈课堂讲义.pdf",
-      "revision": "25464480-30f5-4aad-83d0-9a16752175fb"
     }
   ],
   "notice": {
