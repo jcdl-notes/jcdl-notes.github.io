@@ -276,6 +276,19 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/cpp/general/【C语言与C++】C语言 历年真题卷（含订正）.pdf"
     },
     {
+      "id": "note-d3ffadb5-2b00-489b-ae35-2a8f4818077f",
+      "title": "2018-答案",
+      "course": "cpp",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": false,
+      "credit": "",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-18",
+      "file": "files/2026-fall/cpp/general/2018-答案.pdf"
+    },
+    {
       "id": "note-aaffc702-3500-45e6-81c5-5270dcf722ff",
       "title": "2022-答案",
       "course": "cpp",
@@ -787,6 +800,12 @@ window.XINHUO_LIBRARY = {
     "revision": "6fc220fe-501d-43f3-ad11-83c598f6428f"
   },
   "announcements": [
+    {
+      "id": "a8942db4-14d0-4a58-a48d-03823adc12ee",
+      "note": "note-d3ffadb5-2b00-489b-ae35-2a8f4818077f",
+      "title": "2018-答案",
+      "month": "2026-12"
+    },
     {
       "id": "e4c6b9cd-7471-43b3-b454-f85c7e82847b",
       "note": "note-ce837dad-d527-4cad-82dd-4b6fcc301a19",
