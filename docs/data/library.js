@@ -276,6 +276,32 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/cpp/general/【C语言与C++】C语言 历年真题卷（含订正）.pdf"
     },
     {
+      "id": "note-55e9e74d-1e0d-411c-9579-2fb6d171de9e",
+      "title": "18-24年期末历年卷",
+      "course": "cpp",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": false,
+      "credit": "",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-18",
+      "file": "files/2026-fall/cpp/general/18-24年期末历年卷.pdf"
+    },
+    {
+      "id": "note-c7047be5-e56c-47e8-ab14-1aa931346d06",
+      "title": "期中试卷4套",
+      "course": "cpp",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": false,
+      "credit": "",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-18",
+      "file": "files/2026-fall/cpp/general/期中试卷4套.pdf"
+    },
+    {
       "id": "note-ca0708ce-51c1-4419-80f2-5979e3b849b0",
       "title": "C++程序设计",
       "course": "cpp",
@@ -378,19 +404,6 @@ window.XINHUO_LIBRARY = {
       "topics": [],
       "updated": "2026-12-03",
       "file": "files/2026-fall/cpp/general/C++第一章+第二章基础语法.pdf"
-    },
-    {
-      "id": "note-5b904f39-bdaa-44a6-8832-d0da30ffc222",
-      "title": "C++历年卷全",
-      "course": "cpp",
-      "edition": "2026-fall",
-      "kind": "习题整理",
-      "featured": false,
-      "credit": "",
-      "summary": "",
-      "topics": [],
-      "updated": "2026-12-18",
-      "file": "files/2026-fall/cpp/general/C++历年卷全.pdf"
     },
     {
       "id": "note-2434a115-dfc9-49c0-bcb5-91799f4d3c3b",
@@ -658,9 +671,15 @@ window.XINHUO_LIBRARY = {
   },
   "announcements": [
     {
-      "id": "37928d66-c4e4-491f-ad52-363ef3ad49db",
-      "note": "note-5b904f39-bdaa-44a6-8832-d0da30ffc222",
-      "title": "C++历年卷全",
+      "id": "a3533ca4-8f7b-4dfc-92c8-ee2d62532f1b",
+      "note": "note-55e9e74d-1e0d-411c-9579-2fb6d171de9e",
+      "title": "18-24年期末历年卷",
+      "month": "2026-12"
+    },
+    {
+      "id": "f79a59e4-3b5c-4a8f-8fc7-399df08837ca",
+      "note": "note-c7047be5-e56c-47e8-ab14-1aa931346d06",
+      "title": "期中试卷4套",
       "month": "2026-12"
     },
     {
