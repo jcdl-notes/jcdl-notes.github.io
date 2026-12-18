@@ -434,6 +434,21 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/engineering-math/general/王帅工程数学3.5历年试卷及答案.pdf"
     },
     {
+      "id": "note-986cc687-e1f3-4c88-a107-a5c0a4f94266",
+      "title": "大学物理II_2025-2026期末试卷_重排版",
+      "course": "physics-ii",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": false,
+      "credit": "",
+      "summary": "",
+      "topics": [
+        "25年卷"
+      ],
+      "updated": "2026-12-18",
+      "file": "files/2026-fall/physics-ii/general/大学物理II_2025-2026期末试卷_重排版.pdf"
+    },
+    {
       "id": "note-3bb9f045-9633-464a-a78d-4c03138fc787",
       "title": "半导体技术基础重要英文术语",
       "course": "semiconductor",
@@ -554,6 +569,24 @@ window.XINHUO_LIBRARY = {
       "assetId": 781464521
     },
     {
+      "id": "note-fe4e7642-b0a6-4347-a46d-9ee9b03d5850",
+      "title": "大学物理2+光学",
+      "kind": "专题笔记",
+      "credit": "张毅",
+      "topics": [
+        "光学"
+      ],
+      "course": "physics-ii",
+      "edition": "2026-fall",
+      "featured": false,
+      "summary": "",
+      "updated": "2026-12-18",
+      "file": "https://github.com/jcdl-notes/jcdl-notes.github.io/releases/download/course-pdfs/physics-ii-a229b083-a7c6-4f4f-996d-89378bcb44da.pdf",
+      "filename": "大学物理2+光学.pdf",
+      "bytes": 69280890,
+      "assetId": 901793435
+    },
+    {
       "id": "note-d48aad9d-5c53-43c4-9d31-386cfcb875c4",
       "title": "大学物理",
       "kind": "习题整理",
@@ -587,24 +620,6 @@ window.XINHUO_LIBRARY = {
       "filename": "半导体错题 1.pdf",
       "bytes": 162650916,
       "assetId": 770603680
-    },
-    {
-      "id": "note-fe4e7642-b0a6-4347-a46d-9ee9b03d5850",
-      "title": "大学物理2+光学",
-      "kind": "专题笔记",
-      "credit": "张毅",
-      "topics": [
-        "光学"
-      ],
-      "course": "physics-ii",
-      "edition": "2026-fall",
-      "featured": false,
-      "summary": "",
-      "updated": "2026-12-18",
-      "file": "https://github.com/jcdl-notes/jcdl-notes.github.io/releases/download/course-pdfs/physics-ii-a229b083-a7c6-4f4f-996d-89378bcb44da.pdf",
-      "filename": "大学物理2+光学.pdf",
-      "bytes": 69280890,
-      "assetId": 901793435
     }
   ],
   "notice": {
@@ -613,6 +628,12 @@ window.XINHUO_LIBRARY = {
     "revision": "6fc220fe-501d-43f3-ad11-83c598f6428f"
   },
   "announcements": [
+    {
+      "id": "b2686675-82be-493d-a49a-68fb3513d1de",
+      "note": "note-986cc687-e1f3-4c88-a107-a5c0a4f94266",
+      "title": "大学物理II_2025-2026期末试卷_重排版",
+      "month": "2026-12"
+    },
     {
       "id": "a264b0ec-115f-426f-be1d-a5dee2821287",
       "note": "note-fe4e7642-b0a6-4347-a46d-9ee9b03d5850",
