@@ -587,6 +587,24 @@ window.XINHUO_LIBRARY = {
       "filename": "半导体错题 1.pdf",
       "bytes": 162650916,
       "assetId": 770603680
+    },
+    {
+      "id": "note-fe4e7642-b0a6-4347-a46d-9ee9b03d5850",
+      "title": "大学物理2+光学",
+      "kind": "专题笔记",
+      "credit": "张毅",
+      "topics": [
+        "光学"
+      ],
+      "course": "physics-ii",
+      "edition": "2026-fall",
+      "featured": false,
+      "summary": "",
+      "updated": "2026-12-18",
+      "file": "https://github.com/jcdl-notes/jcdl-notes.github.io/releases/download/course-pdfs/physics-ii-a229b083-a7c6-4f4f-996d-89378bcb44da.pdf",
+      "filename": "大学物理2+光学.pdf",
+      "bytes": 69280890,
+      "assetId": 901793435
     }
   ],
   "notice": {
@@ -595,6 +613,12 @@ window.XINHUO_LIBRARY = {
     "revision": "6fc220fe-501d-43f3-ad11-83c598f6428f"
   },
   "announcements": [
+    {
+      "id": "a264b0ec-115f-426f-be1d-a5dee2821287",
+      "note": "note-fe4e7642-b0a6-4347-a46d-9ee9b03d5850",
+      "title": "大学物理2+光学",
+      "month": "2026-12"
+    },
     {
       "id": "05862c84-9b03-4f49-b973-ded98f6d906e",
       "note": "note-e4085917-25ce-425d-835a-beb884eee2dc",
