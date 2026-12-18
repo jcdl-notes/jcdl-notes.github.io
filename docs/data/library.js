@@ -315,6 +315,19 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/cpp/general/2023-答案.pdf"
     },
     {
+      "id": "note-b51fccf3-0324-4a7d-9304-251585118bd8",
+      "title": "2023-试卷",
+      "course": "cpp",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": false,
+      "credit": "",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-18",
+      "file": "files/2026-fall/cpp/general/2023-试卷.pdf"
+    },
+    {
       "id": "note-ca0708ce-51c1-4419-80f2-5979e3b849b0",
       "title": "C++程序设计",
       "course": "cpp",
@@ -683,6 +696,12 @@ window.XINHUO_LIBRARY = {
     "revision": "6fc220fe-501d-43f3-ad11-83c598f6428f"
   },
   "announcements": [
+    {
+      "id": "9ec84f4a-31bf-4165-b65e-4d5ae24de4e0",
+      "note": "note-b51fccf3-0324-4a7d-9304-251585118bd8",
+      "title": "2023-试卷",
+      "month": "2026-12"
+    },
     {
       "id": "6e59f9b3-c0e3-4bd5-a65f-15cc1ad3a665",
       "note": "note-e0d338ab-953e-42bf-a0ca-52c09ae51dfe",
