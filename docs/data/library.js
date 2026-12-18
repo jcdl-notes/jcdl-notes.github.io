@@ -341,6 +341,19 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/cpp/general/C++程序设计_2024_A卷_答案 (1).pdf"
     },
     {
+      "id": "note-c2b978f3-c197-4d72-9eaf-d42689045410",
+      "title": "C++程序设计_2024_A卷_题目",
+      "course": "cpp",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": false,
+      "credit": "",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-18",
+      "file": "files/2026-fall/cpp/general/C++程序设计_2024_A卷_题目.pdf"
+    },
+    {
       "id": "note-ca0708ce-51c1-4419-80f2-5979e3b849b0",
       "title": "C++程序设计",
       "course": "cpp",
@@ -709,6 +722,12 @@ window.XINHUO_LIBRARY = {
     "revision": "6fc220fe-501d-43f3-ad11-83c598f6428f"
   },
   "announcements": [
+    {
+      "id": "51359991-3615-470a-b76e-a7857eaddd18",
+      "note": "note-c2b978f3-c197-4d72-9eaf-d42689045410",
+      "title": "C++程序设计_2024_A卷_题目",
+      "month": "2026-12"
+    },
     {
       "id": "f7d09a45-d441-4549-9b93-0ceddcf1fd48",
       "note": "note-26262532-16e6-4a3b-9e3b-45cb05f5b7fd",
