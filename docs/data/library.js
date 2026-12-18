@@ -99,6 +99,19 @@ window.XINHUO_LIBRARY = {
   ],
   "resources": [
     {
+      "id": "note-8aaf3ac0-a32e-4e3b-99fe-48cbe66c191e",
+      "title": "高数一",
+      "course": "calculus-i",
+      "edition": "2026-fall",
+      "kind": "完整笔记",
+      "featured": true,
+      "credit": "秦美琳",
+      "summary": "",
+      "topics": [],
+      "updated": "2026-12-18",
+      "file": "files/2026-fall/calculus-i/featured/高数一.pdf"
+    },
+    {
       "id": "note-aaa40894-5bfc-4ac9-b41b-49b4d56bc535",
       "title": "高等数学Ⅰ",
       "course": "calculus-i",
@@ -624,22 +637,6 @@ window.XINHUO_LIBRARY = {
       "assetId": 894596328
     },
     {
-      "id": "note-f3334dd5-f34e-453e-9101-7bdd54055dd0",
-      "title": "半导体习题",
-      "kind": "习题整理",
-      "credit": "沈明慧",
-      "topics": [],
-      "course": "semiconductor",
-      "edition": "2026-fall",
-      "featured": false,
-      "summary": "",
-      "updated": "2026-11-22",
-      "file": "https://github.com/jcdl-notes/jcdl-notes.github.io/releases/download/course-pdfs/semiconductor-c60d7007-f053-443c-8c78-2f5300b2c317.pdf",
-      "filename": "半导体错题 1.pdf",
-      "bytes": 162650916,
-      "assetId": 770603680
-    },
-    {
       "id": "note-5dd81199-b5a8-46cc-bef2-cea260a0c047",
       "title": "半导体基础_主要知识点总结(1)",
       "kind": "专题笔记",
@@ -656,6 +653,22 @@ window.XINHUO_LIBRARY = {
       "filename": "半导体基础_主要知识点总结(1).pdf",
       "bytes": 34684946,
       "assetId": 901839021
+    },
+    {
+      "id": "note-f3334dd5-f34e-453e-9101-7bdd54055dd0",
+      "title": "半导体习题",
+      "kind": "习题整理",
+      "credit": "沈明慧",
+      "topics": [],
+      "course": "semiconductor",
+      "edition": "2026-fall",
+      "featured": false,
+      "summary": "",
+      "updated": "2026-11-22",
+      "file": "https://github.com/jcdl-notes/jcdl-notes.github.io/releases/download/course-pdfs/semiconductor-c60d7007-f053-443c-8c78-2f5300b2c317.pdf",
+      "filename": "半导体错题 1.pdf",
+      "bytes": 162650916,
+      "assetId": 770603680
     }
   ],
   "notice": {
@@ -664,6 +677,12 @@ window.XINHUO_LIBRARY = {
     "revision": "6fc220fe-501d-43f3-ad11-83c598f6428f"
   },
   "announcements": [
+    {
+      "id": "6484342d-40b7-4480-8f7d-49dbb3d180c3",
+      "note": "note-8aaf3ac0-a32e-4e3b-99fe-48cbe66c191e",
+      "title": "高数一",
+      "month": "2026-12"
+    },
     {
       "id": "0bf3b026-34e7-4156-9c0b-a3bd2e0c4a42",
       "note": "note-5dd81199-b5a8-46cc-bef2-cea260a0c047",
