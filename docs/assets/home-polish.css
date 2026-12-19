@@ -702,3 +702,95 @@ body {
     transition: none;
   }
 }
+
+.hero-content, .library-note, #library-title { overflow-wrap: anywhere; }
+.library-note { white-space: pre-line; }
+@media (max-width: 620px) {
+  .hero-link { max-width: 45%; }
+  #library-title { text-wrap: balance; }
+}
+
+/* 手机浏览时避免固定栏和弹窗背景反复采样页面。 */
+@media (max-width: 760px), (hover: none) and (pointer: coarse) {
+  .top {
+    background: #fafcff;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .course-dialog::backdrop,
+  .notice-dialog::backdrop,
+  .announcement-dialog::backdrop {
+    background: rgba(11, 26, 48, .59);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  html:has(dialog[open]) { overflow: hidden; }
+  .course-dialog, .announcement-dialog, .notice-dialog { overscroll-behavior: contain; }
+  .course-dialog, .announcement-dialog { max-height: 88svh; }
+  .course-dialog-header { padding-block: 17px 12px; }
+  .course-dialog-header h2 { font-size: 21px; }
+  .tabs button, .close, .file-actions .action, .announcement-tabs button,
+  .announcement-close, .announcement-trigger, .notice-checkbox { min-height: 44px; }
+  .close, .announcement-trigger { width: 44px; }
+  .tabs button, .filter-feature, .hero-link, .course, .action,
+  .announcement-trigger, .notice-confirm, .announcement-close {
+    transition: none;
+    touch-action: manipulation;
+  }
+  .course:hover, .course:hover .arrow, .hero-link:hover, .action:hover,
+  .announcement-trigger:hover, .notice-confirm:hover, .announcement-close:hover {
+    transform: none;
+  }
+  .course:hover { box-shadow: none; border-color: #e5ebf3; }
+  .course:active,.tabs button:active { background: #edf4ff; }
+  .search input, .select select { font-size: 16px; }
+  .search input::placeholder { color: #65748a; }
+  .file-actions .action { display:inline-flex; justify-content:center; align-items:center; }
+  .course-dialog > #course-files { padding-bottom: max(18px, env(safe-area-inset-bottom)); }
+  .course, .search, .select { scroll-margin-top: 82px; }
+}
+@media (max-width: 620px) {
+  .hero { margin-top: 14px; box-shadow: 0 5px 14px #18345b14; }
+  .hero-content { padding: 21px 19px 18px; }
+  .eyebrow { margin-bottom: 12px; padding: 0; background: none; border: none; font-size: 11px; }
+  .hero h1 { font-size: clamp(25px, 8.4vw, 38px); letter-spacing: 0; }
+  .hero h1 br, .hero h1 span:last-child { display: none; }
+  .hero-copy { max-width: none; margin: 10px 0 14px; line-height: 1.65; }
+  .hero-brand { width: min(49%, 210px); position: absolute; top: auto; bottom: 17px; right: 5%; margin: 0; transform: none; }
+  .hero-link { min-height: 44px; padding-inline: 13px; gap: 14px; }
+  .library { margin-top: 14px; padding: 19px 14px; scroll-margin-top: 72px; }
+  .library h2 { font-size: 23px; }
+  .section-head { gap: 4px; margin-bottom: 10px; align-items:center; }
+  .section-head .section-kicker { margin-bottom: 4px; }
+  .library-note { font-size: 12px; padding: 9px 10px; margin-bottom: 13px; }
+  .search { padding-inline: 11px; }
+  .stats, .result-count, .term-tag, .card-foot { color: #566983; }
+  .toolbar { margin: 10px 0 12px; flex-wrap: wrap; gap: 4px; align-items: center; }
+  .result-count { margin-left: auto; padding-top: 0; }
+  .tabs { gap: 3px; }
+  .tabs button { padding: 5px 9px; font-size: 12px; }
+  .course-kinds { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 6px; }
+  .course-kinds button { padding-inline: 3px; border-radius: 10px; font-size: 13px; }
+  .course { min-height: 145px; padding: 11px; }
+  .course-name { font-size: 14px; text-wrap: balance; }
+  .card-foot { font-size: 11px; }
+  .card-foot > span:first-child { text-wrap: balance; }
+  .term-tag { padding: 4px 6px; }
+  .file-actions .action { flex: 1 0 auto; }
+}
+@media (max-width: 360px) {
+  .hero-link { gap: 7px; }
+  .hero-brand { width: 47%; }
+  .stats { max-width: 92px; }
+  .hero h1 { font-size: 7.9vw; }
+  .course-kinds button { font-size: 12px; }
+  .course { padding: 10px; }
+  .arrow { display: none; }
+  .course .card-foot { font-size: 10px; }
+  .search input::placeholder { font-size: 13px; }
+}
+@media (max-height: 480px) and (pointer: coarse) {
+  .course-dialog { max-height: 96svh; }
+  .course-dialog-header { padding-block: 9px; }
+  .course-dialog-header h2 { margin-bottom: 6px; font-size: 18px; }
+}

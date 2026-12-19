@@ -173,3 +173,31 @@ body {
     transition: none;
   }
 }
+
+@media (max-width: 760px), (hover: none) and (pointer: coarse) {
+  .reader-toolbar {
+    top: 0;
+    background: #f9fbff;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    box-shadow: 0 2px 6px rgba(26,50,82,.06);
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+  .reader-toolbar input { font-size: 16px; min-height: 44px; width: 3.6em; }
+  .reader-toolbar .action, #back-to-library, #original {
+    min-height: 44px;
+    padding: 10px 12px;
+    touch-action: manipulation;
+  }
+  .reader-mode, .reader-page h2 { color: #51647f; }
+  .reader-page img { box-shadow: none; }
+  .reader-paper { border: none; padding: 0; background: none; box-shadow: none; }
+  .reader-page { margin-bottom: 12px; }
+  .reader-header .wrap { width:calc(100% - 24px); gap: 8px; }
+}
+@media (max-width: 380px) {
+  .reader-mode { display: none; }
+  .reader-toolbar { justify-content: center; }
+  .reader-header .action,#back-to-library { padding-inline: 9px; font-size: 12px; }
+}

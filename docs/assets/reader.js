@@ -100,19 +100,42 @@
   paper.append(fragment);
   toolbar.hidden = false;
 
+  const mobile = matchMedia("(max-width: 760px), (hover: none) and (pointer: coarse)");
+  // 手机滚动期间复用页顶位置，图片尺寸或视口变化后再测量。
+  let pageTops;
+  function invalidatePages() {
+    pageTops = null;
+    scheduleUpdate();
+  }
+  if ("ResizeObserver" in window) {
+    const observer = new ResizeObserver(invalidatePages);
+    function watchLayout() {
+      observer.disconnect();
+      if (mobile.matches) {
+        for (const element of [paper, toolbar, document.body]) observer.observe(element);
+      }
+      invalidatePages();
+    }
+    mobile.addEventListener("change",watchLayout);
+    watchLayout();
+  }
   function updatePage() {
     pending = false;
+    const cached = mobile.matches && "ResizeObserver" in window;
+    const y = window.scrollY;
+    if (cached && !pageTops) pageTops = pages.map(page => page.getBoundingClientRect().top + y);
     const line = toolbar.offsetHeight + 18;
     let low = 0;
     let high = pages.length-1;
     while (low < high) {
       const middle = Math.ceil((low+high)/2);
-      if (pages[middle].getBoundingClientRect().top <= line) low = middle;
+      const top = cached ? pageTops[middle] - y : pages[middle].getBoundingClientRect().top;
+      if (top <= line) low = middle;
       else high = middle-1;
     }
     let current = low+1;
     if (window.scrollY+window.innerHeight >= document.documentElement.scrollHeight-2) current = pages.length;
-    if (document.activeElement !== pageField) pageField.value = String(current);
+    if (document.activeElement !== pageField && pageField.value !== String(current)) pageField.value = String(current);
   }
   function scheduleUpdate() {
     if (pending) return;
@@ -122,6 +145,7 @@
   function go(value) {
     const section = pages[value-1];
     if (!section) return;
+    if (mobile.matches) section.querySelector("img").loading = "eager";
     const heading = section.querySelector("h2");
     heading.tabIndex = -1;
     heading.focus({preventScroll:true});
@@ -133,6 +157,11 @@
     go(Number(pageField.value));
   });
   window.addEventListener("scroll",scheduleUpdate,{passive:true});
-  window.addEventListener("resize",scheduleUpdate);
+  let width = window.innerWidth;
+  window.addEventListener("resize",() => {
+    if (width !== window.innerWidth) pageTops = null;
+    width = window.innerWidth;
+    scheduleUpdate();
+  });
   updatePage();
 })();

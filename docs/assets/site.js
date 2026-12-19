@@ -52,6 +52,21 @@
     const errors = catalog.validate(data);
     if (errors.length) throw new Error(errors.join("\n"));
     data = catalog.publicLibrary(data);
+    if (data.home) {
+      const home = catalog.homeSettings(data);
+      const hero = document.querySelector(".hero-content");
+      hero.querySelector(".eyebrow").lastChild.textContent = " " + home.eyebrow;
+      hero.querySelector(".hero-link").firstChild.textContent = home.button + " ";
+      const title = $("page-title");
+      title.firstChild.textContent = home.title;
+      title.querySelector("br").nextSibling.textContent = home.subtitle;
+      const copy = hero.querySelector(".hero-copy");
+      copy.firstChild.textContent = home.intro;
+      copy.lastChild.textContent = home.guide;
+      $("library-title").textContent = home.section;
+      $("search").placeholder = home.search;
+      document.querySelector(".library-note").textContent = home.note;
+    }
     document.dispatchEvent(new CustomEvent("xinhuo:announcements", {detail:data}));
   } catch (error) {
     catalogStatus.textContent = "暂时无法加载资料，请刷新页面重试。";
@@ -94,7 +109,18 @@
     $("terms").append(button);
     tabButtons.set(id,button);
   }
-  for (const element of [search,edition]) element.addEventListener("input",render);
+  const mobile = matchMedia("(max-width: 760px), (hover: none) and (pointer: coarse)");
+  edition.addEventListener("input",render);
+  let lastQuery = search.value;
+  function searchChanged(event) {
+    if (mobile.matches && (event.isComposing || lastQuery === search.value)) return;
+    lastQuery = search.value;
+    render();
+  }
+  search.addEventListener("input",searchChanged);
+  search.addEventListener("compositionend",event => {
+    if (mobile.matches) searchChanged(event);
+  });
   function setFeatured(pressed) {
     featured.setAttribute("aria-pressed", String(pressed));
     featuredStar.textContent = pressed ? "★" : "☆";

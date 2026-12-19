@@ -2,6 +2,21 @@
 (() => {
   const prefix = "window.XINHUO_LIBRARY = ";
   const kinds = ["完整笔记", "专题笔记", "习题整理", "其他复习资料"];
+  const homeFields = {
+    eyebrow: ["横幅上方小标题","集成电路学院 · 学习互助",24],
+    button: ["浏览按钮","浏览课程",6],
+    title: ["主标题前半句","芯火相传",6],
+    subtitle: ["主标题后半句","笔记助学",6],
+    intro: ["横幅介绍第一句","把学长学姐整理过的复习笔记，留给下一届同学。",48],
+    guide: ["横幅介绍第二句","按课程查找知识点、专题笔记和习题整理。",48],
+    section: ["课程区标题","按课程查找",10],
+    search: ["搜索框提示","搜索课程、资料或知识点，例如 电路",40],
+    note: ["资料使用说明","本站笔记和资料由同学整理分享，仅供学习交流与复习参考。使用时请结合教材和课件核对。课程要求和考试范围以任课教师发布的信息为准。",400]
+  };
+  function homeSettings(data) {
+    return Object.fromEntries(Object.entries(homeFields).map(([key,[,fallback]]) =>
+      [key, data.home?.[key] || fallback]));
+  }
   const defaultNotice = {
     title: "资料使用提示",
     text: [
@@ -30,6 +45,12 @@
   function validate(data) {
     const errors = [];
     if (!data || !["terms","courses","editions","resources"].every(key => Array.isArray(data[key]))) return ["目录缺少学期、课程、届次或资料数组。"];
+    if (data.home !== undefined) {
+      for (const [key,[label,,limit]] of Object.entries(homeFields)) {
+        const value = data.home?.[key];
+        if (typeof value !== "string" || !value.trim() || value.length > limit) errors.push(label + "为空或过长。");
+      }
+    }
     const idValid = id => typeof id === "string" && /^[a-z0-9][a-z0-9-]*$/.test(id);
     for (const key of ["terms","courses","editions","resources"]) {
       const seen = new Set();
@@ -104,6 +125,6 @@
     return JSON.parse(normalized.slice(prefix.length, -1));
   }
   function serialize(data) { return prefix + JSON.stringify(data, null, 2) + ";\n"; }
-  globalThis.XinhuoCatalog = {kinds, fileURL, safeFilename, validate, publicLibrary, noticeSettings,
+  globalThis.XinhuoCatalog = {homeFields, homeSettings, kinds, fileURL, safeFilename, validate, publicLibrary, noticeSettings,
     announcementText, announcementRevision, validMonth, parse, serialize};
 })();
