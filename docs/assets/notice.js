@@ -30,6 +30,8 @@
   const timelinePanel = $("announcement-timeline-panel");
   const entries = $("announcement-entries");
   let activeNotice;
+  // 旧版本用 "1" 表示已关闭。只有管理员主动重新提醒才切换弹窗批次。
+  const reminder = () => activeNotice.reminder || "1";
   let noticeRead = false;
   let timeline = [];
   const readEntries = readHistory();
@@ -97,7 +99,10 @@
     renderNotice(event.detail);
     renderTimeline(event.detail);
     trigger.hidden = false;
-    if (read("localStorage", noticeKey) !== "1" && read("sessionStorage", noticeKey) !== "1") notice.showModal();
+    const dismissed = read("localStorage", noticeKey) === "1";
+    const seen = dismissed ? (read("localStorage", noticeKey+"-reminder") || "1")
+      : read("sessionStorage", noticeKey);
+    if (seen !== reminder()) notice.showModal();
   }, {once:true});
   trigger.addEventListener("click", () => {
     selectPanel(false);
@@ -109,7 +114,10 @@
     if ($("notice-dismiss-permanently").checked) save("localStorage", noticeKey, "1");
   });
   notice.addEventListener("close", () => {
-    save("sessionStorage", noticeKey, "1");
+    save("sessionStorage", noticeKey, reminder());
+    if (read("localStorage", noticeKey) === "1") {
+      save("localStorage", noticeKey+"-reminder", reminder());
+    }
     markNoticeRead();
     updateBadge();
   });
