@@ -21,30 +21,6 @@ window.XINHUO_LIBRARY = {
   ],
   "courses": [
     {
-      "id": "engineering-drawing",
-      "term": "y1-fall",
-      "name": "图学基础与计算机绘图（工程制图）",
-      "mark": "图"
-    },
-    {
-      "id": "college-computing",
-      "term": "y1-fall",
-      "name": "大学计算机",
-      "mark": "计"
-    },
-    {
-      "id": "cpp",
-      "term": "y1-fall",
-      "name": "C++程序设计",
-      "mark": "程"
-    },
-    {
-      "id": "calculus-i",
-      "term": "y1-fall",
-      "name": "高等数学I",
-      "mark": "数"
-    },
-    {
       "id": "semiconductor",
       "term": "y2-fall",
       "name": "半导体技术基础",
@@ -67,6 +43,30 @@ window.XINHUO_LIBRARY = {
       "term": "y2-fall",
       "name": "大学物理II",
       "mark": "物"
+    },
+    {
+      "id": "engineering-drawing",
+      "term": "y1-fall",
+      "name": "图学基础与计算机绘图（工程制图）",
+      "mark": "图"
+    },
+    {
+      "id": "college-computing",
+      "term": "y1-fall",
+      "name": "大学计算机",
+      "mark": "计"
+    },
+    {
+      "id": "cpp",
+      "term": "y1-fall",
+      "name": "C++程序设计",
+      "mark": "程"
+    },
+    {
+      "id": "calculus-i",
+      "term": "y1-fall",
+      "name": "高等数学I",
+      "mark": "数"
     },
     {
       "id": "communications",
