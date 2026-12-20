@@ -742,7 +742,7 @@ body {
     transform: none;
   }
   .course:hover { box-shadow: none; border-color: #e5ebf3; }
-  .course:active,.tabs button:active { background: #edf4ff; }
+  .course:active .arrow { color: #244b7c; }
   .search input, .select select { font-size: 16px; }
   .search input::placeholder { color: #65748a; }
   .file-actions .action { display:inline-flex; justify-content:center; align-items:center; }

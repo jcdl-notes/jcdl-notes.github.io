@@ -35,9 +35,17 @@ button,select {
   cursor: pointer
 }
 
-@media (hover: none) and (pointer: coarse) {
-  .student {
-    -webkit-tap-highlight-color: transparent
+/* 部分手机会把主指针报告为鼠标，窄屏和触屏均直接覆盖点按高亮。 */
+@media (max-width: 760px), (pointer: coarse), (any-pointer: coarse) {
+  .student, .student * {
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0)
+  }
+}
+
+/* 触屏内核可能沿手形光标向上寻找整块高亮区域。 */
+@media (pointer: coarse), (any-pointer: coarse) and (max-width: 760px) {
+  .student button, .student a, .student label, .student select {
+    cursor: default
   }
 }
 
