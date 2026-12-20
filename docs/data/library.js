@@ -655,6 +655,22 @@ window.XINHUO_LIBRARY = {
       "updated": "2026-12-19",
       "file": "files/2026-fall/cpp/general/C++程序设计期中辅导与朋辈课堂讲义.pdf",
       "revision": "25464480-30f5-4aad-83d0-9a16752175fb"
+    },
+    {
+      "id": "note-6ffeb9d5-7c32-4d97-9760-a1771d8d72ca",
+      "title": "电路历年题13-25年",
+      "kind": "习题整理",
+      "credit": "",
+      "topics": [],
+      "course": "circuits",
+      "edition": "2026-fall",
+      "featured": false,
+      "summary": "",
+      "updated": "2026-12-20",
+      "file": "https://github.com/jcdl-notes/jcdl-notes.github.io/releases/download/course-pdfs/circuits-30faa9bb-b568-465d-83a2-4666e64c3902.pdf",
+      "filename": "电路历年题13-25年.pdf",
+      "bytes": 29463198,
+      "assetId": 910049377
     }
   ],
   "notice": {
@@ -663,6 +679,12 @@ window.XINHUO_LIBRARY = {
     "revision": "6fc220fe-501d-43f3-ad11-83c598f6428f"
   },
   "announcements": [
+    {
+      "id": "e0f44b8a-d8dd-455d-953b-cada064ece5e",
+      "note": "note-6ffeb9d5-7c32-4d97-9760-a1771d8d72ca",
+      "title": "电路历年题13-25年",
+      "month": "2026-12"
+    },
     {
       "id": "6484342d-40b7-4480-8f7d-49dbb3d180c3",
       "note": "note-8aaf3ac0-a32e-4e3b-99fe-48cbe66c191e",
