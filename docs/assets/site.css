@@ -35,6 +35,12 @@ button,select {
   cursor: pointer
 }
 
+@media (hover: none) and (pointer: coarse) {
+  .student {
+    -webkit-tap-highlight-color: transparent
+  }
+}
+
 a {
   color: inherit
 }
