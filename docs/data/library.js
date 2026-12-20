@@ -246,21 +246,6 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/circuits/general/《电路》必会大题.pdf"
     },
     {
-      "id": "note-20a7acbe-d4f1-45f0-9fd4-f0d899b257bf",
-      "title": "电路23.24.25年题",
-      "course": "circuits",
-      "edition": "2026-fall",
-      "kind": "习题整理",
-      "featured": false,
-      "credit": "",
-      "summary": "",
-      "topics": [
-        "23.24.25年期末题"
-      ],
-      "updated": "2026-11-28",
-      "file": "files/2026-fall/circuits/general/电路历年题.pdf"
-    },
-    {
       "id": "note-9558fc3b-31f0-49d4-a6d8-1a3ee2b8efde",
       "title": "计算机",
       "course": "college-computing",
