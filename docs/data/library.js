@@ -218,21 +218,6 @@ window.XINHUO_LIBRARY = {
       "file": "files/2026-fall/calculus-i/general/高数上期中.pdf"
     },
     {
-      "id": "note-58de1121-1aef-488e-8423-6209f3059286",
-      "title": "电路题库汇编（含解答）",
-      "course": "circuits",
-      "edition": "2026-fall",
-      "kind": "习题整理",
-      "featured": true,
-      "credit": "熊付林",
-      "summary": "",
-      "topics": [
-        "习题解答"
-      ],
-      "updated": "2026-11-28",
-      "file": "files/2026-fall/circuits/featured/电路题库汇编.pdf"
-    },
-    {
       "id": "note-452f6bfa-edbf-43ba-9c77-964b58ca38bc",
       "title": "《电路》必会大题",
       "course": "circuits",
@@ -671,6 +656,21 @@ window.XINHUO_LIBRARY = {
       "filename": "电路历年题13-25年.pdf",
       "bytes": 29463198,
       "assetId": 910049377
+    },
+    {
+      "id": "note-58de1121-1aef-488e-8423-6209f3059286",
+      "title": "电路题库汇编（含个人解答）",
+      "course": "circuits",
+      "edition": "2026-fall",
+      "kind": "习题整理",
+      "featured": true,
+      "credit": "熊付林",
+      "summary": "",
+      "topics": [
+        "习题解答"
+      ],
+      "updated": "2026-12-23",
+      "file": "files/2026-fall/circuits/featured/电路题库汇编.pdf"
     }
   ],
   "notice": {
@@ -679,6 +679,13 @@ window.XINHUO_LIBRARY = {
     "revision": "6fc220fe-501d-43f3-ad11-83c598f6428f"
   },
   "announcements": [
+    {
+      "id": "c583d817-551d-4178-a404-f411ff37493f",
+      "note": "note-58de1121-1aef-488e-8423-6209f3059286",
+      "title": "电路题库汇编（含个人解答）",
+      "month": "2026-12",
+      "previousTitle": "电路题库汇编（含解答）"
+    },
     {
       "id": "e0f44b8a-d8dd-455d-953b-cada064ece5e",
       "note": "note-6ffeb9d5-7c32-4d97-9760-a1771d8d72ca",
